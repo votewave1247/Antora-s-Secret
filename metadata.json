@@ -1,0 +1,10 @@
+{
+  "name": "Remix Antora\u0027s Little Universe",
+  "description": "A cozy, warm, and playful mobile app created by Rahat for Antora featuring a secret password guardian, face-capture selfie sticker generator, love notes, interactive cat mascot, mini games, and couple memory scrapbook.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
